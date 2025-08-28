@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f5f5" />
+  
+  <!-- Adventure Category Image -->
+  <g transform="translate(50, 50) scale(0.8)">
+    <!-- Mountains -->
+    <polygon points="0,200 100,50 200,150 300,30 400,200" fill="#003da5" />
+    <polygon points="0,200 50,120 100,150 150,100 200,200" fill="#002a70" />
+    
+    <!-- Sun -->
+    <circle cx="320" cy="50" r="30" fill="#e60012" />
+    <circle cx="320" cy="50" r="20" fill="#f5f5f5" />
+    
+    <!-- Road -->
+    <path d="M50,200 C100,180 300,180 350,200" stroke="#333" stroke-width="10" fill="none" />
+    
+    <!-- Adventure Motorcycle -->
+    <g transform="translate(150, 150) scale(0.5)">
+      <!-- Frame -->
+      <path d="M100,150 L150,100 L250,100 L300,150" stroke="#333" stroke-width="8" fill="none" />
+      
+      <!-- Body -->
+      <path d="M150,100 C180,70 220,70 250,100" stroke="#e60012" stroke-width="5" fill="#e60012" />
+      
+      <!-- Seat -->
+      <rect x="180" y="80" width="70" height="20" rx="5" fill="#333" />
+      
+      <!-- Wheels -->
+      <circle cx="100" cy="200" r="50" fill="none" stroke="#333" stroke-width="8" />
+      <circle cx="300" cy="200" r="50" fill="none" stroke="#333" stroke-width="8" />
+      
+      <!-- Adventure specific elements -->
+      <rect x="150" y="50" width="100" height="30" rx="5" fill="#666" /> <!-- Windshield -->
+      <rect x="120" y="120" width="30" height="40" fill="#333" /> <!-- Panniers -->
+      <rect x="250" y="120" width="30" height="40" fill="#333" />
+    </g>
+  </g>
+  
+  <!-- Text label -->
+  <text x="200" y="250" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#003da5" text-anchor="middle">Adventure</text>
+</svg>

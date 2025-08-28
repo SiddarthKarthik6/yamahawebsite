@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <style>
+    .logo-text { font-family: Arial, sans-serif; font-weight: bold; }
+    .primary { fill: #003da5; }
+    .secondary { fill: #e60012; }
+  </style>
+  <rect x="10" y="15" width="40" height="30" rx="5" class="primary"/>
+  <text x="60" y="38" class="logo-text primary" font-size="24">NONAME</text>
+  <text x="60" y="50" class="logo-text secondary" font-size="12">YAMAHA DEALER</text>
+</svg>
